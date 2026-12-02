@@ -1,6 +1,6 @@
 # *Hunteria umbellata* Seed Extract — Multi-Target Molecular Docking Pipeline
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/hunteria-umbellata-docking/blob/main/notebooks/Hunteria_umbellata_Vina_Docking.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ogbonnachijioke/hunteria-umbellata-docking/blob/main/notebooks/Hunteria_umbellata_Vina_Docking.ipynb)
 
 Reproducible structure-based molecular docking of the **14 GC-MS-identified compounds** from the methanolic seed extract of *Hunteria umbellata* (Chijioke, Akoh & Okoro, 2025, *AJRIMPS* 14(4):164–174) against **seven anti-ulcer and antibacterial protein targets** using **AutoDock Vina v1.2.7**, **Meeko**, **RDKit**, **sPyRMSD**, **ProLIF**, and **py3Dmol**.
 
