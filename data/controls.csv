@@ -1,0 +1,11 @@
+control_id,target_pdb,role,name,pubchem_cid,smiles_docking,notes
+CTRL_VON,5YLU,native_redock,Vonoprazan (HKT),15981397,C[NH2+]Cc1cn(S(=O)(=O)c2cccnc2)c(-c2ccccc2F)c1,"pKa 9.1-9.3; protonated secondary amine active in luminal conduit"
+CTRL_OME,5YLU,external_ref,Omeprazole (prodrug),4594,COc1ccc2[nH]c(S(=O)Cc3ncc(C)c(OC)c3C)nc2c1,"Manuscript positive control (20 mg/kg); non-covalent benchmark only (covalent prodrug caveat)"
+CTRL_MEF,5IKR,native_redock,Mefenamic acid (ID8),4044,Cc1cccc(Nc2ccccc2C(=O)[O-])c1C,"pH 7.4 carboxylate; native COX-2 inhibitor in 5IKR"
+CTRL_N73,4XCT,native_redock,ARP101 / EN73 (N73),NA,FETCH_RCSB:N73,"SMILES fetched automatically from RCSB ChemComp API for exact stereochemical match"
+CTRL_DJM,6ZJA,native_redock,DJM (6ZJA urease inhibitor),NA,Cc1cc(C)cc(-n2ccnc2SCC(=O)NO)c1,"Hydroxamate inhibitor bridging bi-nickel center in H. pylori urease"
+CTRL_AHA,6ZJA,external_ref,Acetohydroxamic acid,1990,CC(=O)NO,"FDA-approved competitive urease inhibitor (1E9Y native ligand)"
+CTRL_07N,3TTZ,native_redock,Pyrrolamide 07N,NA,FETCH_RCSB:07N,"SMILES fetched automatically from RCSB ChemComp API (deprotonated carboxylate handled at pH 7.4)"
+CTRL_RLI,4DUH,native_redock,Bithiazole RLI,NA,CCC(=O)Nc1nc(C)c(-c2csc(Nc3ccc(C(=O)[O-])cc3)n2)s1,"pH 7.4 carboxylate; native E. coli GyrB ATP-pocket inhibitor"
+CTRL_NOV,3TTZ;4DUH,external_ref,Novobiocin,54675769,CC1=C(C=CC2=C1OC(=O)C(=C2O)NC(=O)C3=CC(=C(C=C3)O)CC=C(C)C)O[C@H]4[C@@H]([C@@H]([C@H](C(O4)(C)C)OC)OC(=O)N)O,"Canonical aminocoumarin GyrB ATPase reference inhibitor"
+CTRL_DIF,4G4K,external_ref,Diflunisal (optional cleft ref),3059,O=C([O-])c1cc(-c2ccc(F)cc2F)ccc1O,"pH 7.4 anionic biaryl salicylate reference; 4G4K has no co-crystallized drug for RMSD redocking"

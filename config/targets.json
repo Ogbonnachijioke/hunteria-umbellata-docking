@@ -1,0 +1,212 @@
+{
+  "5YLU": {
+    "name": "Gastric H+,K+-ATPase (Proton Pump)",
+    "track": "Anti-Ulcer",
+    "organism": "Sus scrofa (expressed in Homo sapiens)",
+    "resolution_A": 2.8,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A",
+      "B"
+    ],
+    "native_ligand_resname": "HKT",
+    "native_ligand_chain": "A",
+    "keep_cofactors": [],
+    "metal_substitutions": {},
+    "compartment_ph": "acidic_lumen",
+    "scoring_modes": [
+      "vina"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "key_residues": [
+      "A:123",
+      "A:138",
+      "A:331",
+      "A:335",
+      "A:343",
+      "A:791",
+      "A:795",
+      "A:799",
+      "A:820"
+    ],
+    "external_controls": [
+      "CTRL_OME"
+    ]
+  },
+  "5IKR": {
+    "name": "Human Cyclooxygenase-2 (COX-2)",
+    "track": "Anti-Ulcer",
+    "organism": "Homo sapiens",
+    "resolution_A": 2.34,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A"
+    ],
+    "native_ligand_resname": "ID8",
+    "native_ligand_chain": "A",
+    "keep_cofactors": [
+      "COH"
+    ],
+    "metal_substitutions": {
+      "CO": "FE"
+    },
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "external_controls": []
+  },
+  "4XCT": {
+    "name": "Human Matrix Metalloproteinase-9 (MMP-9)",
+    "track": "Anti-Ulcer",
+    "organism": "Homo sapiens",
+    "resolution_A": 1.3,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A"
+    ],
+    "native_ligand_resname": "N73",
+    "native_ligand_chain": "A",
+    "keep_cofactors": [
+      "ZN",
+      "CA"
+    ],
+    "metal_substitutions": {},
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina",
+      "ad4zn"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "external_controls": []
+  },
+  "6ZJA": {
+    "name": "Helicobacter pylori Urease (UreA/UreB heterodimer)",
+    "track": "Dual Anti-Ulcer/Antibacterial",
+    "organism": "Helicobacter pylori",
+    "resolution_A": 2.0,
+    "method": "CRYO-EM",
+    "keep_chains": [
+      "A",
+      "B"
+    ],
+    "native_ligand_resname": "DJM",
+    "native_ligand_chain": "B",
+    "keep_cofactors": [
+      "NI",
+      "KCX"
+    ],
+    "metal_substitutions": {
+      "NI": "ZN"
+    },
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina",
+      "ad4"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "key_residues": [
+      "B:219",
+      "B:321",
+      "B:322"
+    ],
+    "external_controls": [
+      "CTRL_AHA"
+    ]
+  },
+  "3TTZ": {
+    "name": "Staphylococcus aureus DNA Gyrase B (ATPase)",
+    "track": "Antibacterial",
+    "organism": "Staphylococcus aureus",
+    "resolution_A": 1.63,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A"
+    ],
+    "native_ligand_resname": "07N",
+    "native_ligand_chain": "A",
+    "keep_cofactors": [],
+    "metal_substitutions": {},
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "external_controls": [
+      "CTRL_NOV"
+    ]
+  },
+  "4DUH": {
+    "name": "Escherichia coli DNA Gyrase B (24 kDa ATPase)",
+    "track": "Antibacterial",
+    "organism": "Escherichia coli K-12",
+    "resolution_A": 1.5,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A"
+    ],
+    "native_ligand_resname": "RLI",
+    "native_ligand_chain": "A",
+    "keep_cofactors": [],
+    "metal_substitutions": {},
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina"
+    ],
+    "pocket_mode": "native_ligand",
+    "box_padding_A": 5.0,
+    "min_box_A": 22.0,
+    "external_controls": [
+      "CTRL_NOV"
+    ]
+  },
+  "4G4K": {
+    "name": "Staphylococcus aureus AgrA (LytTR Domain)",
+    "track": "Anti-Virulence",
+    "organism": "Staphylococcus aureus",
+    "resolution_A": 1.52,
+    "method": "X-RAY",
+    "keep_chains": [
+      "A"
+    ],
+    "native_ligand_resname": null,
+    "native_ligand_chain": "A",
+    "keep_cofactors": [],
+    "metal_substitutions": {},
+    "compartment_ph": "physiological_7.4",
+    "scoring_modes": [
+      "vina"
+    ],
+    "pocket_mode": "residue_centroid",
+    "pocket_residues": [
+      200,
+      201,
+      218,
+      229,
+      233
+    ],
+    "box_padding_A": 6.0,
+    "min_box_A": 22.0,
+    "key_residues": [
+      "A:200",
+      "A:201",
+      "A:218",
+      "A:229",
+      "A:233"
+    ],
+    "external_controls": [
+      "CTRL_DIF"
+    ]
+  }
+}
